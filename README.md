@@ -2,9 +2,9 @@
 
 [**Portfolio**](https://alexarceodeveloper.github.io/portfolio/?lang=en)　·　[**En español**](https://alexarceodeveloper.github.io/portfolio/?lang=es)　·　[**All projects**](https://github.com/AlexArceoDeveloper/portfolio)　·　[**LinkedIn**](https://www.linkedin.com/in/alejandro-alfonso-a-028949a7/)
 
-I’m a **.NET backend developer** specialising in systems integration and applied AI. At PwC Spain, I design agent workflows for logistics operations. Previously, I developed .NET services for residents and staff at the Northern Ireland Housing Executive in Belfast.
+I’m a **.NET backend developer**. My focus is C# API design, data modelling with SQL Server and systems integration on Azure. My personal projects explore how software behaves when a request is retried, a network connection drops or an AI agent needs permission to act.
 
-[Experience and technical background →](https://alexarceodeveloper.github.io/portfolio/?lang=en#experience)
+[Explore my technical skills →](https://alexarceodeveloper.github.io/portfolio/?lang=en#skills)
 
 ## Engineering decisions in code
 
@@ -20,7 +20,7 @@ Three personal projects, each with a design trade-off you can inspect in the imp
 
 ## More projects
 
-| Work | Example |
+| Area | Personal project |
 | :--- | :--- |
 | **Search and retrieval** | [Knowledge Hub](https://alexarceodeveloper.github.io/portfolio/projects/agentic-knowledge-hub/) combines a .NET API with Python evaluation and retrieval adapters for pgvector and Qdrant. |
 | **Client apps** | [Field Assistant](https://alexarceodeveloper.github.io/portfolio/projects/field-assistant-blazor-hybrid/) is a .NET MAUI Blazor Hybrid client that [queues work offline](https://github.com/AlexArceoDeveloper/portfolio/tree/main/10-field-assistant-blazor-hybrid) without saving access tokens in the queue. |
@@ -30,7 +30,7 @@ Three personal projects, each with a design trade-off you can inspect in the imp
 [Browse all projects →](https://alexarceodeveloper.github.io/portfolio/#projects)
 
 <details>
-<summary>More about my technical background</summary>
+<summary>Technologies and tools</summary>
 
 - **Backend and data:** .NET Core, ASP.NET MVC, SQL Server, T-SQL, SSMS, EF Core and PostgreSQL.
 - **Automation and reporting:** Power Apps, Dataverse, Power Automate, Copilot Studio, Python, LLMs, retrieval-augmented generation and Power BI.
@@ -39,4 +39,4 @@ Three personal projects, each with a design trade-off you can inspect in the imp
 
 </details>
 
-These examples use fictional data. They contain no employer or client code.
+The examples use fictional or simulated data.
