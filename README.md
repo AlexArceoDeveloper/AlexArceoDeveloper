@@ -42,10 +42,15 @@ Three personal projects, each with a design trade-off you can inspect in the imp
 <tr><td align="center"><a href="https://www.credly.com/badges/2bc6a349-ec30-4a3b-8be4-eab2582b5b3c"><img src="https://images.credly.com/size/340x340/images/657e35f5-f580-4152-88c2-0c48788d9894/blob" width="110" alt="Claude Partner Badge - Partner Sales Essentials"><br>Claude Partner Badge - Partner Sales Essentials</a></td><td><strong>Anthropic</strong><br>Issued December 2026</td></tr>
 </table>
 
-**Anthropic Education course-completion certificates** (December 2026)
+**Anthropic Education course-completion certificates** (November–December 2026)
 
 - [AI Fluency: Framework & Foundations](https://verify.skilljar.com/c/9xb2zg7fhzj6)
 - [Building with the Claude API](https://verify.skilljar.com/c/9m5ymdpd7huz)
+- [Claude on Google Cloud](https://verify.skilljar.com/c/mbs9z4vjgxjn)
+- [Claude Code in Action](https://verify.skilljar.com/c/z2d3vt4g3ob3)
+- [Claude with Amazon Bedrock](https://verify.skilljar.com/c/uph2pa3tk4yd)
+- [Introduction to Model Context Protocol](https://verify.skilljar.com/c/qdxig7ffi2t3)
+- [Claude 101](https://verify.skilljar.com/c/ympwqggfqngs)
 
 ### OpenAI Academy
 
@@ -59,6 +64,10 @@ Three personal projects, each with a design trade-off you can inspect in the imp
 | [Agents and Workflows](https://oaiacademy.credential.net/a02ee28d-796e-4302-8485-d25c0e3c8e88) | Course badge | Dec 2026 – Jun 2027 |
 | [Scope AI Solutions](https://oaiacademy.credential.net/714c4f53-00a2-4604-9a83-087f069df273) | Course badge | Dec 2026 – Jun 2027 |
 | [Evaluate AI Applications](https://oaiacademy.credential.net/9254fffc-ad9a-42d2-876e-24db22c056dd) | Course badge | Dec 2026 – Jun 2027 |
+| [Design and Build Agentic Systems](https://oaiacademy.credential.net/5cf71557-9ff9-4961-b15f-578d81a4827a) | Course badge | Dec 2026 – Jun 2027 |
+| [Build with Retrieval-Augmented Generation](https://oaiacademy.credential.net/5cf5e504-f2b4-4cb8-971d-67b0b2d1a574) | Course badge | Dec 2026 – Jun 2027 |
+| [AI for College Students](https://oaiacademy.credential.net/a93a0969-2fe6-461c-8a57-84335303a053) | Course badge | Dec 2026 – Jun 2027 |
+| [AI for Educators](https://oaiacademy.credential.net/cd650b4f-09e6-418f-bda0-2ddaf0efd0d9) | Course badge | Dec 2026 – Jun 2027 |
 
 ### OneStream Software
 
