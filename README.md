@@ -39,6 +39,7 @@ Three personal projects, each with a design trade-off you can inspect in the imp
 
 <table>
 <tr><td align="center"><a href="https://www.credly.com/badges/63d19a4e-3eff-41ac-a6b8-f46c2050eb77"><img src="https://images.credly.com/size/340x340/images/d8bc1ecf-6369-4bf9-8920-84169b35d918/blob" width="110" alt="Claude Partner Badge - Claude Code"><br>Claude Partner Badge - Claude Code</a></td><td><strong>Anthropic</strong><br>Issued December 2026 · Expires June 2027</td></tr>
+<tr><td align="center"><a href="https://www.credly.com/badges/2bc6a349-ec30-4a3b-8be4-eab2582b5b3c"><img src="https://images.credly.com/size/340x340/images/657e35f5-f580-4152-88c2-0c48788d9894/blob" width="110" alt="Claude Partner Badge - Partner Sales Essentials"><br>Claude Partner Badge - Partner Sales Essentials</a></td><td><strong>Anthropic</strong><br>Issued December 2026</td></tr>
 </table>
 
 ### OneStream Software
