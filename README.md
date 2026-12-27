@@ -42,6 +42,24 @@ Three personal projects, each with a design trade-off you can inspect in the imp
 <tr><td align="center"><a href="https://www.credly.com/badges/2bc6a349-ec30-4a3b-8be4-eab2582b5b3c"><img src="https://images.credly.com/size/340x340/images/657e35f5-f580-4152-88c2-0c48788d9894/blob" width="110" alt="Claude Partner Badge - Partner Sales Essentials"><br>Claude Partner Badge - Partner Sales Essentials</a></td><td><strong>Anthropic</strong><br>Issued December 2026</td></tr>
 </table>
 
+**Anthropic Education course-completion certificates** (December 2026)
+
+- [AI Fluency: Framework & Foundations](https://verify.skilljar.com/c/9xb2zg7fhzj6)
+- [Building with the Claude API](https://verify.skilljar.com/c/9m5ymdpd7huz)
+
+### OpenAI Academy
+
+[View my Accredible credential wallet](https://www.credential.net/profile/alejandroalfonsoarceorodriguez936547/wallet)
+
+| Verified credential | Type | Validity |
+| :--- | :--- | :--- |
+| [Apply AI at Work Pathway Completion](https://oaiacademy.credential.net/442ede29-370a-4335-aee8-89d1530b0636) | Pathway completion certificate | Dec 2026 – Jun 2027 |
+| [AI Foundations](https://oaiacademy.credential.net/f1182b52-d6cb-4f16-a512-237c20bd1f7e) | Course badge | Dec 2026 – Jun 2027 |
+| [Applied AI Foundations](https://oaiacademy.credential.net/99ba9e7c-36d8-4873-9f9f-14323edbf097) | Course badge | Dec 2026 – Jun 2027 |
+| [Agents and Workflows](https://oaiacademy.credential.net/a02ee28d-796e-4302-8485-d25c0e3c8e88) | Course badge | Dec 2026 – Jun 2027 |
+| [Scope AI Solutions](https://oaiacademy.credential.net/714c4f53-00a2-4604-9a83-087f069df273) | Course badge | Dec 2026 – Jun 2027 |
+| [Evaluate AI Applications](https://oaiacademy.credential.net/9254fffc-ad9a-42d2-876e-24db22c056dd) | Course badge | Dec 2026 – Jun 2027 |
+
 ### OneStream Software
 
 <table>
