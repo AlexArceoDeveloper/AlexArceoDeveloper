@@ -4,6 +4,8 @@
 
 I’m a **.NET backend developer**. My focus is C# API design, data modelling with SQL Server and systems integration on Azure. My personal projects explore how software behaves when a request is retried, a network connection drops or an AI agent needs permission to act.
 
+My background includes software application development at the Northern Ireland Housing Executive, enterprise software and applied AI at PwC, and earlier leadership of large operational teams in logistics. That experience informs how I approach automation, reliability and systems integration.
+
 [Explore my technical skills →](https://alexarceodeveloper.github.io/portfolio/?lang=en#skills)
 
 ## Engineering decisions in code
@@ -28,6 +30,39 @@ Three personal projects, each with a design trade-off you can inspect in the imp
 | **Financial reporting** | [OneStream Workspace Assemblies](https://alexarceodeveloper.github.io/portfolio/projects/onestream-workspace-assemblies/) shares a C# calculation engine across reporting channels. [Explore the sample report](https://alexarceodeveloper.github.io/portfolio/projects/onestream-workspace-assemblies/flash-2026M3.html). |
 
 [Browse all projects →](https://alexarceodeveloper.github.io/portfolio/#projects)
+
+## Verified credentials
+
+[View my verified Credly profile](https://www.credly.com/users/alejandro-alfonso-arceo-rodriguez)
+
+### Anthropic
+
+<table>
+<tr><td align="center"><a href="https://www.credly.com/badges/63d19a4e-3eff-41ac-a6b8-f46c2050eb77"><img src="https://images.credly.com/size/340x340/images/d8bc1ecf-6369-4bf9-8920-84169b35d918/blob" width="110" alt="Claude Partner Badge - Claude Code"><br>Claude Partner Badge - Claude Code</a></td><td><strong>Anthropic</strong><br>Issued December 2026 · Expires June 2027</td></tr>
+</table>
+
+### OneStream Software
+
+<table>
+<tr>
+<td align="center" valign="top"><a href="https://www.credly.com/badges/58b35e43-0eed-49b7-a714-728dc6830a5c"><img src="https://images.credly.com/size/340x340/images/7b5a4281-edb0-4250-b9e2-59dab7cbc18e/blob" width="86" alt="CPM Express GAAP PV910-SV100 End User Training"><br>CPM Express GAAP PV910-SV100 End User Training</a></td>
+<td align="center" valign="top"><a href="https://www.credly.com/badges/00bca446-0c0a-40df-8b39-8f5511e7e244"><img src="https://images.credly.com/size/340x340/images/824f15ac-7048-4e30-afbd-842301658f04/blob" width="86" alt="OneStream Essentials for Administrators Learning Path"><br>OneStream Essentials for Administrators Learning Path</a></td>
+<td align="center" valign="top"><a href="https://www.credly.com/badges/7c7a8fe2-2e48-42ea-9ba1-14d5944fc51c"><img src="https://images.credly.com/size/340x340/images/e1069bdf-f360-4159-87f6-d4c6ed32686d/blob" width="86" alt="OneStream Essentials: OneStream Administration"><br>OneStream Essentials: OneStream Administration</a></td>
+<td align="center" valign="top"><a href="https://www.credly.com/badges/c5c2b0c0-8d5e-43ec-abce-79f836d7ac7b"><img src="https://images.credly.com/size/340x340/images/9bf702cc-b945-45d4-9d92-5ea59c8c0bfd/blob" width="86" alt="OneStream Essentials: Writing Financial Calculations"><br>OneStream Essentials: Writing Financial Calculations</a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="https://www.credly.com/badges/4bd43020-3ac5-44f7-adba-e703449be961"><img src="https://images.credly.com/size/340x340/images/5559ca81-afd5-490b-a78c-93cd75c6a51d/blob" width="86" alt="First Project Readiness Learning Path"><br>First Project Readiness Learning Path</a></td>
+<td align="center" valign="top"><a href="https://www.credly.com/badges/2a1c8074-1623-4a9b-b250-0c2a4eda0af4"><img src="https://images.credly.com/size/340x340/images/4570925b-fc28-441f-9f26-7f50c8c75e9c/blob" width="86" alt="OneStream Essentials: Building Dashboards"><br>OneStream Essentials: Building Dashboards</a></td>
+<td align="center" valign="top"><a href="https://www.credly.com/badges/f679dc71-8811-4590-89b4-f353b6a02cad"><img src="https://images.credly.com/size/340x340/images/5035d799-ffac-4f07-b344-b746c97c00b5/blob" width="86" alt="OneStream Essentials for Power Users Learning Path"><br>OneStream Essentials for Power Users Learning Path</a></td>
+<td align="center" valign="top"><a href="https://www.credly.com/badges/e4a988a8-7418-455a-a1ca-7e8ae9a0351c"><img src="https://images.credly.com/size/340x340/images/19acc089-ae9a-4a81-9b06-15dc16a21cfd/blob" width="86" alt="OneStream Essentials: Building Basic Reports"><br>OneStream Essentials: Building Basic Reports</a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="https://www.credly.com/badges/f22c7416-e332-4d9c-ab00-a6cbe13e5af7"><img src="https://images.credly.com/size/340x340/images/c68f2e01-fb9a-46cd-99e9-d4c9dc77bd89/blob" width="86" alt="OneStream Essentials: Configuring Core Application Security"><br>OneStream Essentials: Configuring Core Application Security</a></td>
+<td align="center" valign="top"><a href="https://www.credly.com/badges/093701ce-6d75-4cd8-abe5-a77c788a2fe3"><img src="https://images.credly.com/size/340x340/images/d31edab4-ff43-4ff9-a182-020fc3759491/blob" width="86" alt="OneStream Essentials: Implementing OneStream"><br>OneStream Essentials: Implementing OneStream</a></td>
+<td align="center" valign="top"><a href="https://www.credly.com/badges/e1d915d6-b100-4029-8e60-b8a393f6e375"><img src="https://images.credly.com/size/340x340/images/b12c3040-a39e-4111-a58c-c4e81f58503d/blob" width="86" alt="Introduction to OneStream"><br>Introduction to OneStream</a></td>
+<td align="center" valign="top"><a href="https://www.credly.com/badges/239a72ca-2ed6-4c74-8db9-7b063ec60a58"><img src="https://images.credly.com/size/340x340/images/0b5b0386-c595-446e-b769-25d212195262/blob" width="86" alt="OneStream Essentials: Getting Started With OneStream"><br>OneStream Essentials: Getting Started With OneStream</a></td>
+</tr>
+</table>
 
 <details>
 <summary>Technologies and tools</summary>
