@@ -109,12 +109,12 @@ The examples use fictional or simulated data.
 
 [Official Microsoft Learn profile](https://learn.microsoft.com/en-us/users/alexarceo-6385/) · [Full official achievement record](https://learn.microsoft.com/en-us/users/alexarceo-6385/achievements)
 
-**1,457 learning badges · 268 learning-path trophies** (verified 28 December 2026). These are Microsoft Learn educational achievements, not Microsoft professional certifications.
+**1,742 learning badges · 308 learning-path trophies** (verified 29 December 2026). These are Microsoft Learn educational achievements, not Microsoft professional certifications.
 
 | Learning achievements | Verified records |
 |---|---:|
-| [Module badges](microsoft-learn-achievements.md#module-badges-1457) | 1,457 |
-| [Learning-path trophies](microsoft-learn-achievements.md#learning-path-trophies-268) | 268 |
-| **[Complete named inventory](microsoft-learn-achievements.md)** | **1,725** |
+| [Module badges](microsoft-learn-achievements.md#module-badges-1742) | 1,742 |
+| [Learning-path trophies](microsoft-learn-achievements.md#learning-path-trophies-308) | 308 |
+| **[Complete named inventory](microsoft-learn-achievements.md)** | **2,050** |
 
 Every entry in the complete inventory links to its individual official verification record.
