@@ -68,6 +68,8 @@ Three personal projects, each with a design trade-off you can inspect in the imp
 | [Build with Retrieval-Augmented Generation](https://oaiacademy.credential.net/5cf5e504-f2b4-4cb8-971d-67b0b2d1a574) | Course badge | Dec 2026 – Jun 2027 |
 | [AI for College Students](https://oaiacademy.credential.net/a93a0969-2fe6-461c-8a57-84335303a053) | Course badge | Dec 2026 – Jun 2027 |
 | [AI for Educators](https://oaiacademy.credential.net/cd650b4f-09e6-418f-bda0-2ddaf0efd0d9) | Course badge | Dec 2026 – Jun 2027 |
+| [Extend Codex Workflows](https://www.credential.net/6ac91987-f3f9-43c4-baeb-50914027a23f) | Course badge | Dec 2026 |
+| [Scale Codex Across Teams and Systems](https://www.credential.net/76c6547a-416d-4445-b066-417faa40d8b0) | Course badge | Dec 2026 |
 
 ### OneStream Software
 
@@ -109,12 +111,12 @@ The examples use fictional or simulated data.
 
 [Official Microsoft Learn profile](https://learn.microsoft.com/en-us/users/alexarceo-6385/) · [Full official achievement record](https://learn.microsoft.com/en-us/users/alexarceo-6385/achievements)
 
-**1,742 learning badges · 308 learning-path trophies** (verified 29 December 2026). These are Microsoft Learn educational achievements, not Microsoft professional certifications.
+**1,834 learning badges · 334 learning-path trophies** (verified 31 December 2026). These are Microsoft Learn educational achievements, not Microsoft professional certifications.
 
 | Learning achievements | Verified records |
 |---|---:|
-| [Module badges](microsoft-learn-achievements.md#module-badges-1742) | 1,742 |
-| [Learning-path trophies](microsoft-learn-achievements.md#learning-path-trophies-308) | 308 |
-| **[Complete named inventory](microsoft-learn-achievements.md)** | **2,050** |
+| [Module badges](microsoft-learn-achievements.md#module-badges-1834) | 1,834 |
+| [Learning-path trophies](microsoft-learn-achievements.md#learning-path-trophies-334) | 334 |
+| **[Complete named inventory](microsoft-learn-achievements.md)** | **2,168** |
 
 Every entry in the complete inventory links to its individual official verification record.
