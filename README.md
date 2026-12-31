@@ -70,6 +70,7 @@ Three personal projects, each with a design trade-off you can inspect in the imp
 | [AI for Educators](https://oaiacademy.credential.net/cd650b4f-09e6-418f-bda0-2ddaf0efd0d9) | Course badge | Dec 2026 – Jun 2027 |
 | [Extend Codex Workflows](https://www.credential.net/6ac91987-f3f9-43c4-baeb-50914027a23f) | Course badge | Dec 2026 |
 | [Scale Codex Across Teams and Systems](https://www.credential.net/76c6547a-416d-4445-b066-417faa40d8b0) | Course badge | Dec 2026 |
+| [AI Leadership](https://oaiacademy.credential.net/1eba2d44-6a15-4d4a-8b38-637d6b064a09) | Course badge | Dec 2026 – Jun 2027 |
 
 ### OneStream Software
 
