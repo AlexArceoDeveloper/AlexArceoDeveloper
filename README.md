@@ -59,6 +59,7 @@ Three personal projects, each with a design trade-off you can inspect in the imp
 | Verified credential | Type | Validity |
 | :--- | :--- | :--- |
 | [Apply AI at Work Pathway Completion](https://oaiacademy.credential.net/442ede29-370a-4335-aee8-89d1530b0636) | Pathway completion certificate | Dec 2026 – Jun 2027 |
+| [Build with AI - Codex Pathway Completion](https://oaiacademy.credential.net/96a485a8-f45d-47d2-9dab-775133e73169) | Pathway completion certificate | Dec 2026 – Jun 2027 |
 | [AI Foundations](https://oaiacademy.credential.net/f1182b52-d6cb-4f16-a512-237c20bd1f7e) | Course badge | Dec 2026 – Jun 2027 |
 | [Applied AI Foundations](https://oaiacademy.credential.net/99ba9e7c-36d8-4873-9f9f-14323edbf097) | Course badge | Dec 2026 – Jun 2027 |
 | [Agents and Workflows](https://oaiacademy.credential.net/a02ee28d-796e-4302-8485-d25c0e3c8e88) | Course badge | Dec 2026 – Jun 2027 |
@@ -71,6 +72,8 @@ Three personal projects, each with a design trade-off you can inspect in the imp
 | [Extend Codex Workflows](https://www.credential.net/6ac91987-f3f9-43c4-baeb-50914027a23f) | Course badge | Dec 2026 |
 | [Scale Codex Across Teams and Systems](https://www.credential.net/76c6547a-416d-4445-b066-417faa40d8b0) | Course badge | Dec 2026 |
 | [AI Leadership](https://oaiacademy.credential.net/1eba2d44-6a15-4d4a-8b38-637d6b064a09) | Course badge | Dec 2026 – Jun 2027 |
+| [Optimize AI Application Performance](https://oaiacademy.credential.net/b9903eef-026d-41fc-b65d-734b9c82bae2) | Course badge | Dec 2026 – Jun 2027 |
+| [Get Started with Codex](https://oaiacademy.credential.net/5d1707c6-6ba6-47fc-a16d-96c57b33ce37) | Course badge | Dec 2026 – Jun 2027 |
 
 ### OneStream Software
 
