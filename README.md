@@ -42,7 +42,7 @@ Three personal projects, each with a design trade-off you can inspect in the imp
 <tr><td align="center"><a href="https://www.credly.com/badges/2bc6a349-ec30-4a3b-8be4-eab2582b5b3c"><img src="https://images.credly.com/size/340x340/images/657e35f5-f580-4152-88c2-0c48788d9894/blob" width="110" alt="Claude Partner Badge - Partner Sales Essentials"><br>Claude Partner Badge - Partner Sales Essentials</a></td><td><strong>Anthropic</strong><br>Issued December 2026</td></tr>
 </table>
 
-**Claude Partner Academy – course completion certificates** (November–December 2026; Anthropic Education; course completion, not proctored professional certification)
+**Claude Partner Academy – course completion certificates** (November 2026–January 2027; Anthropic Education; course completion, not proctored professional certification)
 
 - [AI Fluency: Framework & Foundations](https://verify.skilljar.com/c/9xb2zg7fhzj6)
 - [Building with the Claude API](https://verify.skilljar.com/c/9m5ymdpd7huz)
@@ -62,6 +62,11 @@ Three personal projects, each with a design trade-off you can inspect in the imp
 - [Introduction to subagents](https://verify.skilljar.com/c/2y3gpzs6ikt4)
 - [AI Fluency for nonprofits](https://verify.skilljar.com/c/ezfg2vk2eitg)
 - [AI Fluency for Small Businesses](https://verify.skilljar.com/c/zrpm8iwtsgjt)
+- [Claude Code 101](https://verify.skilljar.com/c/so7h7dtmee62)
+- [Claude Platform 101](https://verify.skilljar.com/c/v6vaqsdqbwnm)
+- [AI Fluency for Creative Work](https://verify.skilljar.com/c/t73g3zxr49cz)
+- [Working with Claude Fable 5.1](https://verify.skilljar.com/c/v25oay62sijw)
+- [Upgrade a client's build to the Claude 5.5 models](https://verify.skilljar.com/c/3iyeucbj8qon)
 
 ### OpenAI Academy
 
